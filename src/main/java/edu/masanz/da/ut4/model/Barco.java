@@ -98,12 +98,30 @@ public class Barco {
 
     public boolean estaEn(int fila, int col){
 
-        if (fila <= ALTURA_TABLERO && col < ANCHURA_TABLERO && fila >=0 && col >=0){
+        if (esVertical && col == columna && fila == this.fila){
+            return true;
+        }else if (!esVertical && col == columna && fila == this.fila){
             return true;
         }
         return false;
     }
 
+
+    public void tocado(int numBarco, String nombreJugador){
+
+        if (vidas >0){
+            vidas--;
+            System.out.println("EL barco"+numBarco+ " del jugador/a "+nombreJugador+ " ha sido tocado");
+        }
+
+    }
+
+
+    public void hundido(){
+        System.out.println("El barco ha sido hundido");
+    }
+
+    
     @Override
     public String toString() {
         return this.color + "Barco{" +
