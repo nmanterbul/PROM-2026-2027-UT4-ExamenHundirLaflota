@@ -113,7 +113,7 @@ public class Barco {
             vidas--;
             System.out.println("EL barco"+numBarco+ " del jugador/a "+nombreJugador+ " ha sido tocado");
         }
-
+        hundido();
     }
 
 
@@ -121,7 +121,55 @@ public class Barco {
         System.out.println("El barco ha sido hundido");
     }
 
-    
+
+    public int getFila() {
+        return fila;
+    }
+
+    public void setFila(int fila) {
+        this.fila = fila;
+    }
+
+    public int getColumna() {
+        return columna;
+    }
+
+    public void setColumna(int columna) {
+        this.columna = columna;
+    }
+
+    public boolean isEsVertical() {
+        return esVertical;
+    }
+
+    public void setEsVertical(boolean esVertical) {
+        this.esVertical = esVertical;
+    }
+
+    public int getLongitud() {
+        return longitud;
+    }
+
+    public void setLongitud(int longitud) {
+        this.longitud = longitud;
+    }
+
+    public int getVidas() {
+        return vidas;
+    }
+
+    public void setVidas(int vidas) {
+        this.vidas = vidas;
+    }
+
+    public String getColor() {
+        return color;
+    }
+
+    public void setColor(String color) {
+        this.color = color;
+    }
+
     @Override
     public String toString() {
         return this.color + "Barco{" +
